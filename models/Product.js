@@ -12,4 +12,4 @@ const productSchema = new mongoose.Schema({
     }
 }, { timestamps: true });
 
-module.exports = mongoose.model("Product", productSchema); Aaisha011 / Product - Management - Backend
+module.exports = mongoose.model("Product", productSchema);
